@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Placement Quest | Level Up Your Career</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">✦</span><span>placement<span class="brand-light">quest</span></span></div>
+    <div class="profile"><div class="avatar">R</div><div><b>My Journey</b><small>Future Software Engineer</small></div></div>
+    <nav>
+      <a class="active" href="#dashboard">▦ <span>Dashboard</span></a>
+      <a href="#missions">⚡ <span>Daily missions</span></a>
+      <a href="#skills">◈ <span>Skill map</span></a>
+      <a href="#companies">◎ <span>Dream companies</span></a>
+    </nav>
+    <div class="sidebar-bottom"><div class="mini-streak">🔥 <b id="sideStreak">0</b> day streak</div><small>Small steps. Big offers.</small></div>
+  </aside>
+  <main class="main" id="dashboard">
+    <header class="topbar"><div><div class="eyebrow">YOUR PERSONAL PLACEMENT COMPANION</div><h1>Let's level up, Ruba<span class="wave"> ✨</span></h1><p class="muted">Your next opportunity is built one mission at a time.</p></div><div class="date-chip" id="today"></div></header>
+    <section class="hero">
+      <div class="hero-copy"><span class="pill">✦ YOUR QUEST STARTS HERE</span><h2>Build skills.<br><em>Unlock your future.</em></h2><p>Complete today's missions, earn XP and keep your learning streak alive.</p><button class="primary" onclick="document.querySelector('#missions').scrollIntoView({behavior:'smooth'})">Start today's quest <span>→</span></button></div>
+      <div class="hero-art"><div class="orbit orbit1"></div><div class="orbit orbit2"></div><div class="trophy">🏆</div><div class="float-tag tag-xp">⚡ +XP</div><div class="float-tag tag-star">⭐ LEVEL UP</div></div>
+    </section>
+    <section class="stats">
+      <article class="stat-card"><div class="stat-icon purple">⚡</div><div><small>TOTAL XP</small><strong id="xp">0</strong><span>Keep earning!</span></div></article>
+      <article class="stat-card"><div class="stat-icon orange">🔥</div><div><small>DAY STREAK</small><strong id="streak">0</strong><span>Consistency wins</span></div></article>
+      <article class="stat-card"><div class="stat-icon green">✓</div><div><small>MISSIONS DONE</small><strong id="done">0</strong><span>You're making progress</span></div></article>
+      <article class="stat-card"><div class="stat-icon blue">🏅</div><div><small>CURRENT LEVEL</small><strong id="level">1</strong><span id="levelName">Rookie</span></div></article>
+    </section>
+    <div class="section-heading" id="missions"><div><div class="eyebrow">MAKE TODAY COUNT</div><h2>Today's missions <span class="count" id="missionCount">0/4</span></h2></div><span class="reset-note">Your progress saves automatically</span></div>
+    <section class="mission-layout">
+      <div class="mission-list" id="missionList"></div>
+      <aside class="daily-card"><div class="daily-top"><span>DAILY GOAL</span><span>🎯</span></div><h3 id="goalText">0 of 4 completed</h3><div class="progress-track"><div id="goalProgress"></div></div><p id="goalMessage">Finish your missions to complete today's goal.</p><div class="mascot">🦊</div><b>Questy says:</b><p class="quote">“You don't need to be perfect. Just show up and earn your next XP!”</p></aside>
+    </section>
+    <section class="section-heading" id="skills"><div><div class="eyebrow">YOUR GROWTH MAP</div><h2>Skill progress</h2></div><span class="reset-note">Update as you improve</span></section>
+    <section class="skills-grid" id="skillList"></section>
+    <section class="section-heading" id="companies"><div><div class="eyebrow">WHERE YOU'RE HEADED</div><h2>Dream company tracker</h2></div></section>
+    <section class="company-card"><div><span class="company-symbol">✧</span><div><b>My target companies</b><p>Add companies you want to prepare for and track your application stage.</p></div></div><form id="companyForm"><input id="companyInput" placeholder="e.g. Zoho, PayPal, TCS" maxlength="35" required><button class="primary small">Add</button></form><div id="companyList" class="company-list"></div></section>
+    <footer>Made for your journey <span>✦</span> Keep going, one mission at a time.</footer>
+  </main>
+  <script src="app.js"></script>
+</body></html>
